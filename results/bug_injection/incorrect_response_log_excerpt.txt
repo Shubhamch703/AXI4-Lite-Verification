@@ -1,0 +1,26 @@
+Source: user-supplied report in chat. Full simulator transcript not available.
+Compile option: +define+INJECT_BRESP_ERR
+
+# ------------SCOREBOARD REPORT------------
+# Total Transactions -> 41
+# Total Passes -> 1
+# Total Fails -> 40
+# RESULT: VERIFICATION FAILED
+# -----------------------------------------
+# -------------Coverage Report-------------
+# Total Samples -> 41
+# AWADDR             -> 100.00%
+# ARADDR             -> 100.00%
+# WSTRB              -> 56.25%
+# WDATA              -> 71.43%
+# AWPROT             -> 100.00%
+# ARPROT             -> 100.00%
+# BRESP              -> 50.00%
+# RRESP              -> 50.00%
+# Address Relation   -> 100.00%
+# AWADDR x WSTRB     -> 10.94%
+# WDATA x WSTRB      -> 11.61%
+# WSTRB x Relation   -> 34.38%
+# AWADDR x ARADDR    -> 11.33%
+# Overall Coverage   -> 61.23%
+# -----------------------------------------

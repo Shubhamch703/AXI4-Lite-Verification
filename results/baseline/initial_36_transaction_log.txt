@@ -1,0 +1,984 @@
+run -all
+# T=0 [Driver] starting ...
+# T=0 [Monitor] starting ...
+# T=0 [Scoreboard] Starting ...
+# T=0 [Coverage] starting ...
+# T=35000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 35000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 115000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=115000 [Scoreboard] Checking Transaction 1
+# T=115000 [Scoreboard] Memory Updated: ADDR=00000000 DATA=00000000
+# T=115000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=00000000 ACTUAL=00000000
+# T=115000 [Scoreboard] PASS: Write Response
+# T=115000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=120000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 120000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 205000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=205000 [Scoreboard] Checking Transaction 2
+# T=205000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=00000000
+# T=205000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=00000000 ACTUAL=00000000
+# T=205000 [Scoreboard] PASS: Write Response
+# T=205000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=210000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 210000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000008  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000008  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 295000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000008  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000008  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=295000 [Scoreboard] Checking Transaction 3
+# T=295000 [Scoreboard] Memory Updated: ADDR=00000008 DATA=00000000
+# T=295000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000008 EXPECTED=00000000 ACTUAL=00000000
+# T=295000 [Scoreboard] PASS: Write Response
+# T=295000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=300000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 300000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000000c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000000c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 385000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000000c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000000c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=385000 [Scoreboard] Checking Transaction 4
+# T=385000 [Scoreboard] Memory Updated: ADDR=0000000c DATA=00000000
+# T=385000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000000c EXPECTED=00000000 ACTUAL=00000000
+# T=385000 [Scoreboard] PASS: Write Response
+# T=385000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=390000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 390000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000010  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000010  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 475000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000010  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=475000 [Scoreboard] Checking Transaction 5
+# T=475000 [Scoreboard] Memory Updated: ADDR=00000010 DATA=00000000
+# T=475000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000010 EXPECTED=00000000 ACTUAL=00000000
+# T=475000 [Scoreboard] PASS: Write Response
+# T=475000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=480000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 480000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000014  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000014  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 565000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000014  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000014  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=565000 [Scoreboard] Checking Transaction 6
+# T=565000 [Scoreboard] Memory Updated: ADDR=00000014 DATA=00000000
+# T=565000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000014 EXPECTED=00000000 ACTUAL=00000000
+# T=565000 [Scoreboard] PASS: Write Response
+# T=565000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=570000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 570000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000018  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000018  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 655000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000018  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000018  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=655000 [Scoreboard] Checking Transaction 7
+# T=655000 [Scoreboard] Memory Updated: ADDR=00000018 DATA=00000000
+# T=655000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000018 EXPECTED=00000000 ACTUAL=00000000
+# T=655000 [Scoreboard] PASS: Write Response
+# T=655000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=660000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 660000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000001c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000001c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 745000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=745000 [Scoreboard] Checking Transaction 8
+# T=745000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=00000000
+# T=745000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=00000000 ACTUAL=00000000
+# T=745000 [Scoreboard] PASS: Write Response
+# T=745000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=750000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 750000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000020  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000020  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 835000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000020  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000020  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=835000 [Scoreboard] Checking Transaction 9
+# T=835000 [Scoreboard] Memory Updated: ADDR=00000020 DATA=00000000
+# T=835000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000020 EXPECTED=00000000 ACTUAL=00000000
+# T=835000 [Scoreboard] PASS: Write Response
+# T=835000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=840000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 840000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000024  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000024  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 925000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000024  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000024  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=925000 [Scoreboard] Checking Transaction 10
+# T=925000 [Scoreboard] Memory Updated: ADDR=00000024 DATA=00000000
+# T=925000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000024 EXPECTED=00000000 ACTUAL=00000000
+# T=925000 [Scoreboard] PASS: Write Response
+# T=925000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=930000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 930000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000028  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000028  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1015000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000028  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000028  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1015000 [Scoreboard] Checking Transaction 11
+# T=1015000 [Scoreboard] Memory Updated: ADDR=00000028 DATA=00000000
+# T=1015000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000028 EXPECTED=00000000 ACTUAL=00000000
+# T=1015000 [Scoreboard] PASS: Write Response
+# T=1015000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1020000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1020000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000002c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000002c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1105000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000002c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000002c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1105000 [Scoreboard] Checking Transaction 12
+# T=1105000 [Scoreboard] Memory Updated: ADDR=0000002c DATA=00000000
+# T=1105000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000002c EXPECTED=00000000 ACTUAL=00000000
+# T=1105000 [Scoreboard] PASS: Write Response
+# T=1105000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1110000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1110000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000030  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000030  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1195000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000030  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1195000 [Scoreboard] Checking Transaction 13
+# T=1195000 [Scoreboard] Memory Updated: ADDR=00000030 DATA=00000000
+# T=1195000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000030 EXPECTED=00000000 ACTUAL=00000000
+# T=1195000 [Scoreboard] PASS: Write Response
+# T=1195000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1200000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1200000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000034  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000034  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1285000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000034  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000034  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1285000 [Scoreboard] Checking Transaction 14
+# T=1285000 [Scoreboard] Memory Updated: ADDR=00000034 DATA=00000000
+# T=1285000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000034 EXPECTED=00000000 ACTUAL=00000000
+# T=1285000 [Scoreboard] PASS: Write Response
+# T=1285000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1290000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1290000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000038  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000038  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1375000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000038  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1375000 [Scoreboard] Checking Transaction 15
+# T=1375000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=00000000
+# T=1375000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000038 EXPECTED=00000000 ACTUAL=00000000
+# T=1375000 [Scoreboard] PASS: Write Response
+# T=1375000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1380000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1380000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000003c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000003c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1465000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000003c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1465000 [Scoreboard] Checking Transaction 16
+# T=1465000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=00000000
+# T=1465000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000003c EXPECTED=00000000 ACTUAL=00000000
+# T=1465000 [Scoreboard] PASS: Write Response
+# T=1465000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1470000 [Driver] waiting for item ...
+# [Generator] Memory initialization completed
+# T=1470000 [Generator] Loop:1/20 create next item
+# -------------Driver------------
+# Time -> 1470000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000010  PROT=011  VALID=0  READY=0
+# W -> DATA=657c4d15  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000001c  PROT=010  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1555000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=011  VALID=1  READY=1
+# W -> DATA=657c4d15  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=010  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1555000 [Scoreboard] Checking Transaction 17
+# T=1555000 [Scoreboard] Memory Updated: ADDR=00000010 DATA=657c4d15
+# T=1555000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=00000000 ACTUAL=00000000
+# T=1555000 [Scoreboard] PASS: Write Response
+# T=1555000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1560000 [Driver] waiting for item ...
+# T=1560000 [Generator] Loop:2/20 create next item
+# -------------Driver------------
+# Time -> 1560000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000001c  PROT=101  VALID=0  READY=0
+# W -> DATA=b5b2a954  STRB=1010  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=0000001c  PROT=101  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1655000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=101  VALID=1  READY=1
+# W -> DATA=b5b2a954  STRB=1010  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=101  VALID=1  READY=1
+# R -> DATA=b500a900  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1655000 [Scoreboard] Checking Transaction 18
+# T=1655000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=b500a900
+# T=1655000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=b500a900 ACTUAL=b500a900
+# T=1655000 [Scoreboard] PASS: Write Response
+# T=1655000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1660000 [Driver] waiting for item ...
+# T=1660000 [Generator] Loop:3/20 create next item
+# -------------Driver------------
+# Time -> 1660000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000030  PROT=111  VALID=0  READY=0
+# W -> DATA=40f96753  STRB=0100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000030  PROT=011  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1755000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=111  VALID=1  READY=1
+# W -> DATA=40f96753  STRB=0100  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000030  PROT=011  VALID=1  READY=1
+# R -> DATA=00f90000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1755000 [Scoreboard] Checking Transaction 19
+# T=1755000 [Scoreboard] Memory Updated: ADDR=00000030 DATA=00f90000
+# T=1755000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000030 EXPECTED=00f90000 ACTUAL=00f90000
+# T=1755000 [Scoreboard] PASS: Write Response
+# T=1755000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1760000 [Driver] waiting for item ...
+# T=1760000 [Generator] Loop:4/20 create next item
+# -------------Driver------------
+# Time -> 1760000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000001c  PROT=010  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000010  PROT=101  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1845000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=010  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000010  PROT=101  VALID=1  READY=1
+# R -> DATA=657c4d15  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1845000 [Scoreboard] Checking Transaction 20
+# T=1845000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=00000000
+# T=1845000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000010 EXPECTED=657c4d15 ACTUAL=657c4d15
+# T=1845000 [Scoreboard] PASS: Write Response
+# T=1845000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1850000 [Driver] waiting for item ...
+# T=1850000 [Generator] Loop:5/20 create next item
+# -------------Driver------------
+# Time -> 1850000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# W -> DATA=a85553e6  STRB=0000  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000038  PROT=110  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1945000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# W -> DATA=a85553e6  STRB=0000  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000038  PROT=110  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1945000 [Scoreboard] Checking Transaction 21
+# T=1945000 [Scoreboard] Memory Updated: ADDR=00000000 DATA=00000000
+# T=1945000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000038 EXPECTED=00000000 ACTUAL=00000000
+# T=1945000 [Scoreboard] PASS: Write Response
+# T=1945000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1950000 [Driver] waiting for item ...
+# T=1950000 [Generator] Loop:6/20 create next item
+# -------------Driver------------
+# Time -> 1950000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000004  PROT=001  VALID=0  READY=0
+# W -> DATA=fc39068f  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000001c  PROT=100  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2035000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=001  VALID=1  READY=1
+# W -> DATA=fc39068f  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=100  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2035000 [Scoreboard] Checking Transaction 22
+# T=2035000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=fc39068f
+# T=2035000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=00000000 ACTUAL=00000000
+# T=2035000 [Scoreboard] PASS: Write Response
+# T=2035000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2040000 [Driver] waiting for item ...
+# T=2040000 [Generator] Loop:7/20 create next item
+# -------------Driver------------
+# Time -> 2040000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000004  PROT=001  VALID=0  READY=0
+# W -> DATA=773abeef  STRB=1100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000014  PROT=001  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2135000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=001  VALID=1  READY=1
+# W -> DATA=773abeef  STRB=1100  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000014  PROT=001  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2135000 [Scoreboard] Checking Transaction 23
+# T=2135000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=773a068f
+# T=2135000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000014 EXPECTED=00000000 ACTUAL=00000000
+# T=2135000 [Scoreboard] PASS: Write Response
+# T=2135000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2140000 [Driver] waiting for item ...
+# T=2140000 [Generator] Loop:8/20 create next item
+# -------------Driver------------
+# Time -> 2140000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000038  PROT=000  VALID=0  READY=0
+# W -> DATA=a7d07f71  STRB=0110  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=00000004  PROT=001  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2225000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=000  VALID=1  READY=1
+# W -> DATA=a7d07f71  STRB=0110  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=001  VALID=1  READY=1
+# R -> DATA=773a068f  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2225000 [Scoreboard] Checking Transaction 24
+# T=2225000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=00d07f00
+# T=2225000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=773a068f ACTUAL=773a068f
+# T=2225000 [Scoreboard] PASS: Write Response
+# T=2225000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2230000 [Driver] waiting for item ...
+# T=2230000 [Generator] Loop:9/20 create next item
+# -------------Driver------------
+# Time -> 2230000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000000  PROT=100  VALID=0  READY=0
+# W -> DATA=856a0301  STRB=0001  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=001  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2315000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=100  VALID=1  READY=1
+# W -> DATA=856a0301  STRB=0001  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=001  VALID=1  READY=1
+# R -> DATA=00000001  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2315000 [Scoreboard] Checking Transaction 25
+# T=2315000 [Scoreboard] Memory Updated: ADDR=00000000 DATA=00000001
+# T=2315000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=00000001 ACTUAL=00000001
+# T=2315000 [Scoreboard] PASS: Write Response
+# T=2315000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2320000 [Driver] waiting for item ...
+# T=2320000 [Generator] Loop:10/20 create next item
+# -------------Driver------------
+# Time -> 2320000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000038  PROT=111  VALID=0  READY=0
+# W -> DATA=3789f42d  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=111  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2415000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=111  VALID=1  READY=1
+# W -> DATA=3789f42d  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=111  VALID=1  READY=1
+# R -> DATA=00000001  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2415000 [Scoreboard] Checking Transaction 26
+# T=2415000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=3789f42d
+# T=2415000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=00000001 ACTUAL=00000001
+# T=2415000 [Scoreboard] PASS: Write Response
+# T=2415000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2420000 [Driver] waiting for item ...
+# T=2420000 [Generator] Loop:11/20 create next item
+# -------------Driver------------
+# Time -> 2420000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000010  PROT=010  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000020  PROT=010  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2515000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=010  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000020  PROT=010  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2515000 [Scoreboard] Checking Transaction 27
+# T=2515000 [Scoreboard] Memory Updated: ADDR=00000010 DATA=00000000
+# T=2515000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000020 EXPECTED=00000000 ACTUAL=00000000
+# T=2515000 [Scoreboard] PASS: Write Response
+# T=2515000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2520000 [Driver] waiting for item ...
+# T=2520000 [Generator] Loop:12/20 create next item
+# -------------Driver------------
+# Time -> 2520000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000003c  PROT=100  VALID=0  READY=0
+# W -> DATA=00000000  STRB=0100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000002c  PROT=110  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2605000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=100  VALID=1  READY=1
+# W -> DATA=00000000  STRB=0100  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000002c  PROT=110  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2605000 [Scoreboard] Checking Transaction 28
+# T=2605000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=00000000
+# T=2605000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000002c EXPECTED=00000000 ACTUAL=00000000
+# T=2605000 [Scoreboard] PASS: Write Response
+# T=2605000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2610000 [Driver] waiting for item ...
+# T=2610000 [Generator] Loop:13/20 create next item
+# -------------Driver------------
+# Time -> 2610000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000001c  PROT=110  VALID=0  READY=0
+# W -> DATA=019aecc1  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000028  PROT=100  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2705000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=110  VALID=1  READY=1
+# W -> DATA=019aecc1  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000028  PROT=100  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2705000 [Scoreboard] Checking Transaction 29
+# T=2705000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=019aecc1
+# T=2705000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000028 EXPECTED=00000000 ACTUAL=00000000
+# T=2705000 [Scoreboard] PASS: Write Response
+# T=2705000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2710000 [Driver] waiting for item ...
+# T=2710000 [Generator] Loop:14/20 create next item
+# -------------Driver------------
+# Time -> 2710000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000003c  PROT=101  VALID=0  READY=0
+# W -> DATA=51369d7c  STRB=1100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=111  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2805000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=101  VALID=1  READY=1
+# W -> DATA=51369d7c  STRB=1100  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=111  VALID=1  READY=1
+# R -> DATA=773a068f  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2805000 [Scoreboard] Checking Transaction 30
+# T=2805000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=51360000
+# T=2805000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=773a068f ACTUAL=773a068f
+# T=2805000 [Scoreboard] PASS: Write Response
+# T=2805000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2810000 [Driver] waiting for item ...
+# T=2810000 [Generator] Loop:15/20 create next item
+# -------------Driver------------
+# Time -> 2810000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000004  PROT=101  VALID=0  READY=0
+# W -> DATA=ae5e6444  STRB=1110  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2895000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=101  VALID=1  READY=1
+# W -> DATA=ae5e6444  STRB=1110  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# R -> DATA=ae5e648f  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2895000 [Scoreboard] Checking Transaction 31
+# T=2895000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=ae5e648f
+# T=2895000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=ae5e648f ACTUAL=ae5e648f
+# T=2895000 [Scoreboard] PASS: Write Response
+# T=2895000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=2900000 [Driver] waiting for item ...
+# T=2900000 [Generator] Loop:16/20 create next item
+# -------------Driver------------
+# Time -> 2900000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000003c  PROT=100  VALID=0  READY=0
+# W -> DATA=55555555  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=0000001c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 2995000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=100  VALID=1  READY=1
+# W -> DATA=55555555  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=000  VALID=1  READY=1
+# R -> DATA=019aecc1  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2995000 [Scoreboard] Checking Transaction 32
+# T=2995000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=55555555
+# T=2995000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=019aecc1 ACTUAL=019aecc1
+# T=2995000 [Scoreboard] PASS: Write Response
+# T=2995000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=3000000 [Driver] waiting for item ...
+# T=3000000 [Generator] Loop:17/20 create next item
+# -------------Driver------------
+# Time -> 3000000
+# Reset -> ARESETn = 0
+# AW -> ADDR=0000001c  PROT=101  VALID=0  READY=0
+# W -> DATA=eb4f8c38  STRB=0100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=0000001c  PROT=110  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 3085000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=101  VALID=1  READY=1
+# W -> DATA=eb4f8c38  STRB=0100  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=110  VALID=1  READY=1
+# R -> DATA=014fecc1  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3085000 [Scoreboard] Checking Transaction 33
+# T=3085000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=014fecc1
+# T=3085000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=014fecc1 ACTUAL=014fecc1
+# T=3085000 [Scoreboard] PASS: Write Response
+# T=3085000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=3090000 [Driver] waiting for item ...
+# T=3090000 [Generator] Loop:18/20 create next item
+# -------------Driver------------
+# Time -> 3090000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000030  PROT=011  VALID=0  READY=0
+# W -> DATA=821e9aed  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=100  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 3175000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=011  VALID=1  READY=1
+# W -> DATA=821e9aed  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=100  VALID=1  READY=1
+# R -> DATA=00000001  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3175000 [Scoreboard] Checking Transaction 34
+# T=3175000 [Scoreboard] Memory Updated: ADDR=00000030 DATA=821e9aed
+# T=3175000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=00000001 ACTUAL=00000001
+# T=3175000 [Scoreboard] PASS: Write Response
+# T=3175000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=3180000 [Driver] waiting for item ...
+# T=3180000 [Generator] Loop:19/20 create next item
+# -------------Driver------------
+# Time -> 3180000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000038  PROT=011  VALID=0  READY=0
+# W -> DATA=882fc884  STRB=1000  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=011  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# -------------Monitor------------
+# Time -> 3275000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=011  VALID=1  READY=1
+# W -> DATA=882fc884  STRB=1000  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=011  VALID=1  READY=1
+# R -> DATA=00000001  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3275000 [Scoreboard] Checking Transaction 35
+# T=3275000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=8889f42d
+# T=3275000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=00000001 ACTUAL=00000001
+# T=3275000 [Scoreboard] PASS: Write Response
+# T=3275000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=3280000 [Driver] waiting for item ...
+# T=3280000 [Generator] Loop:20/20 create next item
+# -------------Driver------------
+# Time -> 3280000
+# Reset -> ARESETn = 0
+# AW -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# W -> DATA=8981d120  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 3365000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# W -> DATA=8981d120  STRB=1111  VALID=1  READY=1
+# B -> RESP=00  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# R -> DATA=8981d120  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3365000 [Scoreboard] Checking Transaction 36
+# T=3365000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=8981d120
+# T=3365000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=8981d120 ACTUAL=8981d120
+# T=3365000 [Scoreboard] PASS: Write Response
+# T=3365000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=3370000 [Driver] waiting for item ...
+# T=3370000 [Generator] Done generation of 20 random items
+# ------------SCOREBOARD REPORT------------
+# Total Transactions -> 36
+# Total Passes -> 36
+# Total Fails -> 0
+# RESULT: ALL TRANSACTIONS PASSED
+# -----------------------------------------
+# Total Samples -> 36
+# Overall Coverage -> 58.93%
+# ** Note: $finish    : testbench.sv(47)
+#    Time: 3370 ns  Iteration: 2  Instance: /tb_top
+# End time: 00:33:08 on Dec 27,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+End time: 00:33:08 on Dec 27,2026, Elapsed time: 0:00:02
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   0
+    vopt: Errors:   0, Warnings:   1
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   1
+Done

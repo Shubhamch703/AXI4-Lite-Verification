@@ -1,0 +1,1227 @@
+# -------------Driver------------
+# Time -> 35000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 75 ns Started: 75 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 115000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=115000 [Scoreboard] Checking Transaction 1
+# T=115000 [Scoreboard] Memory Updated: ADDR=00000000 DATA=00000000
+# T=115000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=00000000 ACTUAL=00000000
+# T=115000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000000 EXPECTED=00 ACTUAL=01
+# T=115000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# ** Error: (vsim-8565) Illegal state bin was hit at value=1. The bin counter for the illegal bin '\/design_sv_unit::coverage::cg .cp_bresp.exokay' is 1.
+#    Time: 115 ns  Iteration: 2  Region: /design_sv_unit::env::run
+# T=120000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 120000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 165 ns Started: 165 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 205000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=205000 [Scoreboard] Checking Transaction 2
+# T=205000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=00000000
+# T=205000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=00000000 ACTUAL=00000000
+# T=205000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=205000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=210000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 210000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000008  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000008  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 255 ns Started: 255 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 295000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000008  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000008  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=295000 [Scoreboard] Checking Transaction 3
+# T=295000 [Scoreboard] Memory Updated: ADDR=00000008 DATA=00000000
+# T=295000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000008 EXPECTED=00000000 ACTUAL=00000000
+# T=295000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000008 EXPECTED=00 ACTUAL=01
+# T=295000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=300000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 300000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000000c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000000c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 345 ns Started: 345 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 385000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000000c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000000c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=385000 [Scoreboard] Checking Transaction 4
+# T=385000 [Scoreboard] Memory Updated: ADDR=0000000c DATA=00000000
+# T=385000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000000c EXPECTED=00000000 ACTUAL=00000000
+# T=385000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000000c EXPECTED=00 ACTUAL=01
+# T=385000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=390000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 390000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000010  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 435 ns Started: 435 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 475000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000010  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=475000 [Scoreboard] Checking Transaction 5
+# T=475000 [Scoreboard] Memory Updated: ADDR=00000010 DATA=00000000
+# T=475000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000010 EXPECTED=00000000 ACTUAL=00000000
+# T=475000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000010 EXPECTED=00 ACTUAL=01
+# T=475000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=480000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 480000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000014  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000014  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 525 ns Started: 525 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 565000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000014  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000014  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=565000 [Scoreboard] Checking Transaction 6
+# T=565000 [Scoreboard] Memory Updated: ADDR=00000014 DATA=00000000
+# T=565000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000014 EXPECTED=00000000 ACTUAL=00000000
+# T=565000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000014 EXPECTED=00 ACTUAL=01
+# T=565000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=570000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 570000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000018  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000018  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 615 ns Started: 615 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 655000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000018  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000018  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=655000 [Scoreboard] Checking Transaction 7
+# T=655000 [Scoreboard] Memory Updated: ADDR=00000018 DATA=00000000
+# T=655000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000018 EXPECTED=00000000 ACTUAL=00000000
+# T=655000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000018 EXPECTED=00 ACTUAL=01
+# T=655000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=660000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 660000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000001c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 705 ns Started: 705 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 745000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=745000 [Scoreboard] Checking Transaction 8
+# T=745000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=00000000
+# T=745000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=00000000 ACTUAL=00000000
+# T=745000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000001c EXPECTED=00 ACTUAL=01
+# T=745000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=750000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 750000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000020  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000020  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 795 ns Started: 795 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 835000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000020  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000020  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=835000 [Scoreboard] Checking Transaction 9
+# T=835000 [Scoreboard] Memory Updated: ADDR=00000020 DATA=00000000
+# T=835000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000020 EXPECTED=00000000 ACTUAL=00000000
+# T=835000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000020 EXPECTED=00 ACTUAL=01
+# T=835000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=840000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 840000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000024  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000024  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 885 ns Started: 885 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 925000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000024  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000024  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=925000 [Scoreboard] Checking Transaction 10
+# T=925000 [Scoreboard] Memory Updated: ADDR=00000024 DATA=00000000
+# T=925000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000024 EXPECTED=00000000 ACTUAL=00000000
+# T=925000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000024 EXPECTED=00 ACTUAL=01
+# T=925000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=930000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 930000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000028  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000028  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 975 ns Started: 975 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1015000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000028  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000028  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1015000 [Scoreboard] Checking Transaction 11
+# T=1015000 [Scoreboard] Memory Updated: ADDR=00000028 DATA=00000000
+# T=1015000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000028 EXPECTED=00000000 ACTUAL=00000000
+# T=1015000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000028 EXPECTED=00 ACTUAL=01
+# T=1015000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1020000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1020000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000002c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000002c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1065 ns Started: 1065 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1105000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000002c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000002c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1105000 [Scoreboard] Checking Transaction 12
+# T=1105000 [Scoreboard] Memory Updated: ADDR=0000002c DATA=00000000
+# T=1105000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000002c EXPECTED=00000000 ACTUAL=00000000
+# T=1105000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000002c EXPECTED=00 ACTUAL=01
+# T=1105000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1110000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1110000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000030  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1155 ns Started: 1155 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1195000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000030  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1195000 [Scoreboard] Checking Transaction 13
+# T=1195000 [Scoreboard] Memory Updated: ADDR=00000030 DATA=00000000
+# T=1195000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000030 EXPECTED=00000000 ACTUAL=00000000
+# T=1195000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000030 EXPECTED=00 ACTUAL=01
+# T=1195000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1200000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1200000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000034  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000034  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1245 ns Started: 1245 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1285000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000034  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000034  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1285000 [Scoreboard] Checking Transaction 14
+# T=1285000 [Scoreboard] Memory Updated: ADDR=00000034 DATA=00000000
+# T=1285000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000034 EXPECTED=00000000 ACTUAL=00000000
+# T=1285000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000034 EXPECTED=00 ACTUAL=01
+# T=1285000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1290000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1290000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000038  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1335 ns Started: 1335 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1375000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000038  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1375000 [Scoreboard] Checking Transaction 15
+# T=1375000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=00000000
+# T=1375000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000038 EXPECTED=00000000 ACTUAL=00000000
+# T=1375000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000038 EXPECTED=00 ACTUAL=01
+# T=1375000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1380000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1380000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000003c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1425 ns Started: 1425 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1465000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000003c  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1465000 [Scoreboard] Checking Transaction 16
+# T=1465000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=00000000
+# T=1465000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000003c EXPECTED=00000000 ACTUAL=00000000
+# T=1465000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000003c EXPECTED=00 ACTUAL=01
+# T=1465000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1470000 [Driver] waiting for item ...
+# [Generator] Memory initialization completed
+# -------------Driver------------
+# Time -> 1470000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# W -> DATA=aabbccdd  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1515 ns Started: 1515 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1555000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# W -> DATA=aabbccdd  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# R -> DATA=aabbccdd  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1555000 [Scoreboard] Checking Transaction 17
+# T=1555000 [Scoreboard] Memory Updated: ADDR=00000000 DATA=aabbccdd
+# T=1555000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbccdd ACTUAL=aabbccdd
+# T=1555000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000000 EXPECTED=00 ACTUAL=01
+# T=1555000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=1560000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1560000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000040  PROT=000  VALID=0  READY=0
+# W -> DATA=ffffffff  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1645000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000040  PROT=000  VALID=1  READY=1
+# W -> DATA=ffffffff  STRB=1111  VALID=1  READY=1
+# B -> RESP=11  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# R -> DATA=aabbccdd  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1645000 [Scoreboard] Checking Transaction 18
+# T=1645000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbccdd ACTUAL=aabbccdd
+# T=1645000 [Scoreboard] PASS: Write Response
+# T=1645000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1650000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1650000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# W -> DATA=12345678  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000040  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1695 ns Started: 1695 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 1735000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# W -> DATA=12345678  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000040  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=11  VALID=1  READY=1
+# ---------------------------
+# T=1735000 [Scoreboard] Checking Transaction 19
+# T=1735000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=12345678
+# T=1735000 [Scoreboard] Read Data Check Skipped: Invalid Address
+# T=1735000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=1735000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# ** Error: (vsim-8565) Illegal state bin was hit at value=1. The bin counter for the illegal bin '\/design_sv_unit::coverage::cg .cp_bresp.exokay' is 18.
+#    Time: 1735 ns  Iteration: 2  Region: /design_sv_unit::env::run
+# T=1740000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1740000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000044  PROT=000  VALID=0  READY=0
+# W -> DATA=55555555  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000048  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1825000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000044  PROT=000  VALID=1  READY=1
+# W -> DATA=55555555  STRB=1111  VALID=1  READY=1
+# B -> RESP=11  VALID=1  READY=1
+# AR -> ADDR=00000048  PROT=000  VALID=1  READY=1
+# R -> DATA=00000000  RESP=11  VALID=1  READY=1
+# ---------------------------
+# T=1825000 [Scoreboard] Checking Transaction 20
+# T=1825000 [Scoreboard] Read Data Check Skipped: Invalid Address
+# T=1825000 [Scoreboard] PASS: Write Response
+# T=1825000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1830000 [Driver] waiting for item ...
+# -------------Driver------------
+# Time -> 1830000
+# Reset -> ARESETn = 1
+# AW -> ADDR=ffffffc0  PROT=000  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# -------------Monitor------------
+# Time -> 1915000
+# Reset -> ARESETn = 1
+# AW -> ADDR=ffffffc0  PROT=000  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=11  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=000  VALID=1  READY=1
+# R -> DATA=aabbccdd  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=1915000 [Scoreboard] Checking Transaction 21
+# T=1915000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbccdd ACTUAL=aabbccdd
+# T=1915000 [Scoreboard] PASS: Write Response
+# T=1915000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION PASSED
+# T=1920000 [Driver] waiting for item ...
+# [Generator] Invalid address testing completed
+# T=1920000 [Generator] Loop:1/20 create next item
+# -------------Driver------------
+# Time -> 1920000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=001  VALID=0  READY=0
+# W -> DATA=fc39068f  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000001c  PROT=100  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 1965 ns Started: 1965 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2005000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=001  VALID=1  READY=1
+# W -> DATA=fc39068f  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=100  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2005000 [Scoreboard] Checking Transaction 22
+# T=2005000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=fc39068f
+# T=2005000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=00000000 ACTUAL=00000000
+# T=2005000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=2005000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# ** Error: (vsim-8565) Illegal state bin was hit at value=1. The bin counter for the illegal bin '\/design_sv_unit::coverage::cg .cp_bresp.exokay' is 19.
+#    Time: 2005 ns  Iteration: 2  Region: /design_sv_unit::env::run
+# T=2010000 [Driver] waiting for item ...
+# T=2010000 [Generator] Loop:2/20 create next item
+# -------------Driver------------
+# Time -> 2010000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=001  VALID=0  READY=0
+# W -> DATA=773abeef  STRB=1100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000014  PROT=001  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2055 ns Started: 2055 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2105000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=001  VALID=1  READY=1
+# W -> DATA=773abeef  STRB=1100  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000014  PROT=001  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2105000 [Scoreboard] Checking Transaction 23
+# T=2105000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=773a068f
+# T=2105000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000014 EXPECTED=00000000 ACTUAL=00000000
+# T=2105000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=2105000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2110000 [Driver] waiting for item ...
+# T=2110000 [Generator] Loop:3/20 create next item
+# -------------Driver------------
+# Time -> 2110000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=000  VALID=0  READY=0
+# W -> DATA=a7d07f71  STRB=0110  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=00000004  PROT=001  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2155 ns Started: 2155 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2195000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=000  VALID=1  READY=1
+# W -> DATA=a7d07f71  STRB=0110  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=001  VALID=1  READY=1
+# R -> DATA=773a068f  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2195000 [Scoreboard] Checking Transaction 24
+# T=2195000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=00d07f00
+# T=2195000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=773a068f ACTUAL=773a068f
+# T=2195000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000038 EXPECTED=00 ACTUAL=01
+# T=2195000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2200000 [Driver] waiting for item ...
+# T=2200000 [Generator] Loop:4/20 create next item
+# -------------Driver------------
+# Time -> 2200000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=100  VALID=0  READY=0
+# W -> DATA=856a0301  STRB=0001  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=001  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2245 ns Started: 2245 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2285000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000000  PROT=100  VALID=1  READY=1
+# W -> DATA=856a0301  STRB=0001  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=001  VALID=1  READY=1
+# R -> DATA=aabbcc01  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2285000 [Scoreboard] Checking Transaction 25
+# T=2285000 [Scoreboard] Memory Updated: ADDR=00000000 DATA=aabbcc01
+# T=2285000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbcc01 ACTUAL=aabbcc01
+# T=2285000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000000 EXPECTED=00 ACTUAL=01
+# T=2285000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2290000 [Driver] waiting for item ...
+# T=2290000 [Generator] Loop:5/20 create next item
+# -------------Driver------------
+# Time -> 2290000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=111  VALID=0  READY=0
+# W -> DATA=3789f42d  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=111  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2335 ns Started: 2335 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2385000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=111  VALID=1  READY=1
+# W -> DATA=3789f42d  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=111  VALID=1  READY=1
+# R -> DATA=aabbcc01  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2385000 [Scoreboard] Checking Transaction 26
+# T=2385000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=3789f42d
+# T=2385000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbcc01 ACTUAL=aabbcc01
+# T=2385000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000038 EXPECTED=00 ACTUAL=01
+# T=2385000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2390000 [Driver] waiting for item ...
+# T=2390000 [Generator] Loop:6/20 create next item
+# -------------Driver------------
+# Time -> 2390000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=010  VALID=0  READY=0
+# W -> DATA=00000000  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000020  PROT=010  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2435 ns Started: 2435 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2485000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000010  PROT=010  VALID=1  READY=1
+# W -> DATA=00000000  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000020  PROT=010  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2485000 [Scoreboard] Checking Transaction 27
+# T=2485000 [Scoreboard] Memory Updated: ADDR=00000010 DATA=00000000
+# T=2485000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000020 EXPECTED=00000000 ACTUAL=00000000
+# T=2485000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000010 EXPECTED=00 ACTUAL=01
+# T=2485000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2490000 [Driver] waiting for item ...
+# T=2490000 [Generator] Loop:7/20 create next item
+# -------------Driver------------
+# Time -> 2490000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=100  VALID=0  READY=0
+# W -> DATA=00000000  STRB=0100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000002c  PROT=110  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2535 ns Started: 2535 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2575000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=100  VALID=1  READY=1
+# W -> DATA=00000000  STRB=0100  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000002c  PROT=110  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2575000 [Scoreboard] Checking Transaction 28
+# T=2575000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=00000000
+# T=2575000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000002c EXPECTED=00000000 ACTUAL=00000000
+# T=2575000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000003c EXPECTED=00 ACTUAL=01
+# T=2575000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2580000 [Driver] waiting for item ...
+# T=2580000 [Generator] Loop:8/20 create next item
+# -------------Driver------------
+# Time -> 2580000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=110  VALID=0  READY=0
+# W -> DATA=019aecc1  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000028  PROT=100  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2625 ns Started: 2625 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2675000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=110  VALID=1  READY=1
+# W -> DATA=019aecc1  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000028  PROT=100  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2675000 [Scoreboard] Checking Transaction 29
+# T=2675000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=019aecc1
+# T=2675000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000028 EXPECTED=00000000 ACTUAL=00000000
+# T=2675000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000001c EXPECTED=00 ACTUAL=01
+# T=2675000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2680000 [Driver] waiting for item ...
+# T=2680000 [Generator] Loop:9/20 create next item
+# -------------Driver------------
+# Time -> 2680000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=101  VALID=0  READY=0
+# W -> DATA=51369d7c  STRB=1100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=111  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2725 ns Started: 2725 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2775000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=101  VALID=1  READY=1
+# W -> DATA=51369d7c  STRB=1100  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=111  VALID=1  READY=1
+# R -> DATA=773a068f  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2775000 [Scoreboard] Checking Transaction 30
+# T=2775000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=51360000
+# T=2775000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=773a068f ACTUAL=773a068f
+# T=2775000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000003c EXPECTED=00 ACTUAL=01
+# T=2775000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2780000 [Driver] waiting for item ...
+# T=2780000 [Generator] Loop:10/20 create next item
+# -------------Driver------------
+# Time -> 2780000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=101  VALID=0  READY=0
+# W -> DATA=ae5e6444  STRB=1110  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2825 ns Started: 2825 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2865000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=101  VALID=1  READY=1
+# W -> DATA=ae5e6444  STRB=1110  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# R -> DATA=ae5e648f  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2865000 [Scoreboard] Checking Transaction 31
+# T=2865000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=ae5e648f
+# T=2865000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=ae5e648f ACTUAL=ae5e648f
+# T=2865000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=2865000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2870000 [Driver] waiting for item ...
+# T=2870000 [Generator] Loop:11/20 create next item
+# -------------Driver------------
+# Time -> 2870000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=100  VALID=0  READY=0
+# W -> DATA=55555555  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=0000001c  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 2915 ns Started: 2915 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 2965000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=100  VALID=1  READY=1
+# W -> DATA=55555555  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=000  VALID=1  READY=1
+# R -> DATA=019aecc1  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=2965000 [Scoreboard] Checking Transaction 32
+# T=2965000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=55555555
+# T=2965000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=019aecc1 ACTUAL=019aecc1
+# T=2965000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000003c EXPECTED=00 ACTUAL=01
+# T=2965000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=2970000 [Driver] waiting for item ...
+# T=2970000 [Generator] Loop:12/20 create next item
+# -------------Driver------------
+# Time -> 2970000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=101  VALID=0  READY=0
+# W -> DATA=eb4f8c38  STRB=0100  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=0000001c  PROT=110  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3015 ns Started: 3015 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3055000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000001c  PROT=101  VALID=1  READY=1
+# W -> DATA=eb4f8c38  STRB=0100  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000001c  PROT=110  VALID=1  READY=1
+# R -> DATA=014fecc1  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3055000 [Scoreboard] Checking Transaction 33
+# T=3055000 [Scoreboard] Memory Updated: ADDR=0000001c DATA=014fecc1
+# T=3055000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000001c EXPECTED=014fecc1 ACTUAL=014fecc1
+# T=3055000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000001c EXPECTED=00 ACTUAL=01
+# T=3055000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3060000 [Driver] waiting for item ...
+# T=3060000 [Generator] Loop:13/20 create next item
+# -------------Driver------------
+# Time -> 3060000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=011  VALID=0  READY=0
+# W -> DATA=821e9aed  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=100  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3105 ns Started: 3105 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3145000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000030  PROT=011  VALID=1  READY=1
+# W -> DATA=821e9aed  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=100  VALID=1  READY=1
+# R -> DATA=aabbcc01  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3145000 [Scoreboard] Checking Transaction 34
+# T=3145000 [Scoreboard] Memory Updated: ADDR=00000030 DATA=821e9aed
+# T=3145000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbcc01 ACTUAL=aabbcc01
+# T=3145000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000030 EXPECTED=00 ACTUAL=01
+# T=3145000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3150000 [Driver] waiting for item ...
+# T=3150000 [Generator] Loop:14/20 create next item
+# -------------Driver------------
+# Time -> 3150000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=011  VALID=0  READY=0
+# W -> DATA=882fc884  STRB=1000  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000000  PROT=011  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3195 ns Started: 3195 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3245000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000038  PROT=011  VALID=1  READY=1
+# W -> DATA=882fc884  STRB=1000  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=011  VALID=1  READY=1
+# R -> DATA=aabbcc01  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3245000 [Scoreboard] Checking Transaction 35
+# T=3245000 [Scoreboard] Memory Updated: ADDR=00000038 DATA=8889f42d
+# T=3245000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbcc01 ACTUAL=aabbcc01
+# T=3245000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000038 EXPECTED=00 ACTUAL=01
+# T=3245000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3250000 [Driver] waiting for item ...
+# T=3250000 [Generator] Loop:15/20 create next item
+# -------------Driver------------
+# Time -> 3250000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# W -> DATA=8981d120  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3295 ns Started: 3295 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3335000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# W -> DATA=8981d120  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000004  PROT=000  VALID=1  READY=1
+# R -> DATA=8981d120  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3335000 [Scoreboard] Checking Transaction 36
+# T=3335000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=8981d120
+# T=3335000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000004 EXPECTED=8981d120 ACTUAL=8981d120
+# T=3335000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=3335000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3340000 [Driver] waiting for item ...
+# T=3340000 [Generator] Loop:16/20 create next item
+# -------------Driver------------
+# Time -> 3340000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000028  PROT=101  VALID=0  READY=0
+# W -> DATA=824ababe  STRB=1110  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000028  PROT=101  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=0
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3385 ns Started: 3385 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3435000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000028  PROT=101  VALID=1  READY=1
+# W -> DATA=824ababe  STRB=1110  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000028  PROT=101  VALID=1  READY=1
+# R -> DATA=824aba00  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3435000 [Scoreboard] Checking Transaction 37
+# T=3435000 [Scoreboard] Memory Updated: ADDR=00000028 DATA=824aba00
+# T=3435000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000028 EXPECTED=824aba00 ACTUAL=824aba00
+# T=3435000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000028 EXPECTED=00 ACTUAL=01
+# T=3435000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3440000 [Driver] waiting for item ...
+# T=3440000 [Generator] Loop:17/20 create next item
+# -------------Driver------------
+# Time -> 3440000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=000  VALID=0  READY=0
+# W -> DATA=00000001  STRB=0010  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=0000003c  PROT=101  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3485 ns Started: 3485 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3525000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=000  VALID=1  READY=1
+# W -> DATA=00000001  STRB=0010  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000003c  PROT=101  VALID=1  READY=1
+# R -> DATA=55550055  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3525000 [Scoreboard] Checking Transaction 38
+# T=3525000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=55550055
+# T=3525000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000003c EXPECTED=55550055 ACTUAL=55550055
+# T=3525000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000003c EXPECTED=00 ACTUAL=01
+# T=3525000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3530000 [Driver] waiting for item ...
+# T=3530000 [Generator] Loop:18/20 create next item
+# -------------Driver------------
+# Time -> 3530000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=010  VALID=0  READY=0
+# W -> DATA=9881da9c  STRB=0110  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=1
+# AR -> ADDR=00000034  PROT=101  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3575 ns Started: 3575 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3615000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000003c  PROT=010  VALID=1  READY=1
+# W -> DATA=9881da9c  STRB=0110  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000034  PROT=101  VALID=1  READY=1
+# R -> DATA=00000000  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3615000 [Scoreboard] Checking Transaction 39
+# T=3615000 [Scoreboard] Memory Updated: ADDR=0000003c DATA=5581da55
+# T=3615000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000034 EXPECTED=00000000 ACTUAL=00000000
+# T=3615000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000003c EXPECTED=00 ACTUAL=01
+# T=3615000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3620000 [Driver] waiting for item ...
+# T=3620000 [Generator] Loop:19/20 create next item
+# -------------Driver------------
+# Time -> 3620000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=101  VALID=0  READY=0
+# W -> DATA=ffffffff  STRB=1011  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=00000000  PROT=010  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3665 ns Started: 3665 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3705000
+# Reset -> ARESETn = 1
+# AW -> ADDR=00000004  PROT=101  VALID=1  READY=1
+# W -> DATA=ffffffff  STRB=1011  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=00000000  PROT=010  VALID=1  READY=1
+# R -> DATA=aabbcc01  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3705000 [Scoreboard] Checking Transaction 40
+# T=3705000 [Scoreboard] Memory Updated: ADDR=00000004 DATA=ff81ffff
+# T=3705000 [Scoreboard] PASS: Read Data Matches
+# ADDR=00000000 EXPECTED=aabbcc01 ACTUAL=aabbcc01
+# T=3705000 [Scoreboard] FAIL: Write Response
+# AWADDR=00000004 EXPECTED=00 ACTUAL=01
+# T=3705000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3710000 [Driver] waiting for item ...
+# T=3710000 [Generator] Loop:20/20 create next item
+# -------------Driver------------
+# Time -> 3710000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000000c  PROT=101  VALID=0  READY=0
+# W -> DATA=01979631  STRB=1111  VALID=0  READY=0
+# B -> RESP=00  VALID=0  READY=0
+# AR -> ADDR=0000003c  PROT=011  VALID=0  READY=0
+# R -> DATA=00000000  RESP=00  VALID=0  READY=1
+# ---------------------------
+# ** Error: Assertion -> Illegal BRESP value: 01
+#    Time: 3755 ns Started: 3755 ns  Scope: tb_top.a0.bresp_legal File: assertions.sv Line: 131
+# -------------Monitor------------
+# Time -> 3795000
+# Reset -> ARESETn = 1
+# AW -> ADDR=0000000c  PROT=101  VALID=1  READY=1
+# W -> DATA=01979631  STRB=1111  VALID=1  READY=1
+# B -> RESP=01  VALID=1  READY=1
+# AR -> ADDR=0000003c  PROT=011  VALID=1  READY=1
+# R -> DATA=5581da55  RESP=00  VALID=1  READY=1
+# ---------------------------
+# T=3795000 [Scoreboard] Checking Transaction 41
+# T=3795000 [Scoreboard] Memory Updated: ADDR=0000000c DATA=01979631
+# T=3795000 [Scoreboard] PASS: Read Data Matches
+# ADDR=0000003c EXPECTED=5581da55 ACTUAL=5581da55
+# T=3795000 [Scoreboard] FAIL: Write Response
+# AWADDR=0000000c EXPECTED=00 ACTUAL=01
+# T=3795000 [Scoreboard] PASS: Read Response
+# [Scoreboard] TRANSACTION FAILED
+# T=3800000 [Driver] waiting for item ...
+# T=3800000 [Generator] Done generation of 20 random items
+# ------------SCOREBOARD REPORT------------
+# Total Transactions -> 41
+# Total Passes -> 3
+# Total Fails -> 38
+# RESULT: VERIFICATION FAILED
+# -----------------------------------------
+# -------------Coverage Report-------------
+# Total Samples -> 41
+# AWADDR             -> 100.00%
+# ARADDR             -> 100.00%
+# WSTRB              -> 56.25%
+# WDATA              -> 71.43%
+# AWPROT             -> 100.00%
+# ARPROT             -> 100.00%
+# BRESP              -> 50.00%
+# RRESP              -> 100.00%
+# Address Relation   -> 100.00%
+# AWADDR x WSTRB     -> 10.94%
+# WDATA x WSTRB      -> 11.61%
+# WSTRB x Relation   -> 34.38%
+# AWADDR x ARADDR    -> 11.33%
+# Overall Coverage   -> 65.07%
+# -----------------------------------------

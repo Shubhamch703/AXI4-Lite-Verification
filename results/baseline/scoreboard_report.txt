@@ -1,0 +1,6 @@
+# ------------SCOREBOARD REPORT------------
+# Total Transactions -> 1021
+# Total Passes -> 1021
+# Total Fails -> 0
+# RESULT: ALL TRANSACTIONS PASSED
+# -----------------------------------------

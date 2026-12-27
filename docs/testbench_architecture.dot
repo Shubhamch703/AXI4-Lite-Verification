@@ -1,0 +1,29 @@
+digraph AXI {
+  graph [bgcolor="white", pad="0.25", splines=line, fontname="Helvetica", fontsize=20, label="AXI4-Lite | Class-based SystemVerilog verification", labelloc=t, labeljust=l];
+  node [shape=box, style="rounded,filled", fillcolor="#EFF6FF", color="#537AA6", fontname="Helvetica", fontsize=12, margin="0.15,0.10", width=2.4];
+  edge [color="#45617C", fontname="Helvetica", fontsize=10, arrowsize=0.8];
+  top [pos="400,580!", label="tb_top\nClock, reset, DUT and test", fillcolor="#E2E8F0", color="#64748B"];
+  test [pos="400,490!", label="test\nConfiguration: vif, num"];
+  env [pos="400,400!", label="env\nConnect and start components"];
+  gen [pos="115,300!", label="Generator\nDirected + random items"];
+  drv [pos="400,300!", label="Driver\nAXI master stimulus"];
+  iface [pos="400,175!", label="axi4_lite_if\nFive VALID/READY channels\nmaster / slave / monitor", fillcolor="#FFF3DB", color="#B28A43"];
+  dut [pos="115,175!", label="slave wrapper + DUT\n32-bit data | 16 words", fillcolor="#FFF3DB", color="#B28A43"];
+  mon [pos="685,175!", label="Monitor\nCapture handshakes"];
+  scb [pos="565,45!", label="Scoreboard\nReference memory + compare", fillcolor="#E8F5E9", color="#51805D"];
+  cov [pos="825,45!", label="Coverage\n9 coverpoints + 4 crosses", fillcolor="#E8F5E9", color="#51805D"];
+  sva [pos="240,45!", label="assertions\n21 concurrent checks", fillcolor="#F3E8FF", color="#8569A4"];
+  top -> test;
+  test -> env;
+  env -> gen [style=dashed];
+  env -> drv [style=dashed];
+  gen -> drv [dir=both];
+  linklabel [pos="257,320!", shape=plain, style="", fontname="Helvetica", fontsize=10, label="drv_mbx / drv_done"];
+  drv -> iface [label="drive / sample"];
+  iface -> dut [dir=both, label="AXI bus"];
+  iface -> mon [style=dashed, label="observe"];
+  iface -> sva [style=dashed, label="observe"];
+  mon -> scb [label="scb_mbx"];
+  mon -> cov;
+  covlabel [pos="808,112!", shape=plain, style="", fontname="Helvetica", fontsize=10, label="cov_mbx"];
+}

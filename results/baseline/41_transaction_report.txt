@@ -1,0 +1,24 @@
+
+# ------------SCOREBOARD REPORT------------
+# Total Transactions -> 41
+# Total Passes -> 41
+# Total Fails -> 0
+# RESULT: ALL TRANSACTIONS PASSED
+# -----------------------------------------
+# -------------Coverage Report-------------
+# Total Samples -> 41
+# AWADDR             -> 100.00%
+# ARADDR             -> 100.00%
+# WSTRB              -> 56.25%
+# WDATA              -> 71.43%
+# AWPROT             -> 100.00%
+# ARPROT             -> 100.00%
+# BRESP              -> 100.00%
+# RRESP              -> 100.00%
+# Address Relation   -> 100.00%
+# AWADDR x WSTRB     -> 10.94%
+# WDATA x WSTRB      -> 11.61%
+# WSTRB x Relation   -> 34.38%
+# AWADDR x ARADDR    -> 11.33%
+# Overall Coverage   -> 68.92%
+# -----------------------------------------

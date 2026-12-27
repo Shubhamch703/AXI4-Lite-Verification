@@ -1,0 +1,17 @@
+# -------------Coverage Report-------------
+# Total Samples -> 1021
+# AWADDR             -> 100.00%
+# ARADDR             -> 100.00%
+# WSTRB              -> 100.00%
+# WDATA              -> 100.00%
+# AWPROT             -> 100.00%
+# ARPROT             -> 100.00%
+# BRESP              -> 100.00%
+# RRESP              -> 100.00%
+# Address Relation   -> 100.00%
+# AWADDR x WSTRB     -> 83.98%
+# WDATA x WSTRB      -> 81.25%
+# WSTRB x Relation   -> 100.00%
+# AWADDR x ARADDR    -> 84.77%
+# Overall Coverage   -> 96.15%
+# -----------------------------------------
