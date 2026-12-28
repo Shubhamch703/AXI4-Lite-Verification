@@ -56,4 +56,9 @@ module tb_top;
 
   end
 
+  initial begin
+    #1ms;
+    $fatal(1, "[Testbench] Simulation timeout");
+  end
+
 endmodule
