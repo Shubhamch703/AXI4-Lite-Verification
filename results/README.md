@@ -17,6 +17,3 @@ The final 1021-pair and 41-pair reports were copied from the outputs provided in
 
 Coverage refers to this testbench's implemented bins, not exhaustive protocol or code coverage. This environment uses a 16-word memory DUT and serialized write/read pairs. Independent AW/W arrival timing, sustained backpressure and concurrent or multiple outstanding transfers have not been comprehensively verified. The response and partial-write results apply to the tested DUT.
 
-## To complete the evidence folder
-
-Optionally download the full final simulator transcript and full WSTRB and SLVERR mutation logs, and capture separate reset and invalid-address waveforms. Do not replace the existing evidence with invented outputs.
