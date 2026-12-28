@@ -1,4 +1,3 @@
-Source: user-supplied report in chat. Full simulator transcript not available.
 Compile option: +define+INJECT_BRESP_ERR
 
 # ------------SCOREBOARD REPORT------------
