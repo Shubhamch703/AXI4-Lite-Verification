@@ -1,4 +1,3 @@
-Source: user-supplied log excerpt in chat. Full simulator transcript not available.
 Compile option: +define+INJECT_WSTRB_BUG
 
 ---------------------------
