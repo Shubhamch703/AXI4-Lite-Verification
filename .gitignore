@@ -1,0 +1,43 @@
+# Questa / ModelSim generated files
+work/
+qrun.out/
+qrun.log
+modelsim.ini
+transcript
+*.wlf
+*.vstf
+*.ucdb
+*.qdb
+*.mpf
+*.mti
+
+# Other simulator outputs
+simv
+simv.daidir/
+csrc/
+obj_dir/
+INCA_libs/
+xcelium.d/
+*.vvp
+
+# Raw waveform dumps (retain screenshots and selected result reports)
+*.vcd
+*.fst
+*.fsdb
+*.vpd
+
+# Build and temporary files
+build/
+out/
+tmp/
+*.tmp
+*.bak
+*~
+*.swp
+
+# Editor and operating-system metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
