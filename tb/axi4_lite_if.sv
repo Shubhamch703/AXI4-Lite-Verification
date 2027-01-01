@@ -3,37 +3,37 @@ interface axi4_lite_if(input bit ACLK);
   logic ARESETn;
 
   // AW 
-  logic        AWVALID;
-  logic        AWREADY;
+  logic AWVALID;
+  logic AWREADY;
   logic [31:0] AWADDR;
   logic [2:0]  AWPROT;
 
   // W 
-  logic        WVALID;
-  logic        WREADY;
+  logic WVALID;
+  logic WREADY;
   logic [31:0] WDATA;
   logic [3:0]  WSTRB;
 
   // B
-  logic        BVALID;
-  logic        BREADY;
+  logic BVALID;
+  logic BREADY;
   logic [1:0]  BRESP;
 
   // AR
-  logic        ARVALID;
-  logic        ARREADY;
+  logic ARVALID;
+  logic ARREADY;
   logic [31:0] ARADDR;
   logic [2:0]  ARPROT;
 
   // R
-  logic        RVALID;
-  logic        RREADY;
+  logic RVALID;
+  logic RREADY;
   logic [31:0] RDATA;
   logic [1:0]  RRESP;
 
   // Modports
   modport slave(input  ACLK, ARESETn,
-           			   AWVALID, AWADDR, AWPROT,
+           			       AWVALID, AWADDR, AWPROT,
                        WVALID, WDATA, WSTRB,
                        BREADY,
                        ARVALID, ARADDR, ARPROT,
@@ -46,7 +46,7 @@ interface axi4_lite_if(input bit ACLK);
                        RVALID, RDATA, RRESP);
   
   modport master(input  ACLK, ARESETn,
-          				AWREADY,
+          				      AWREADY,
                         WREADY,
                         BVALID, BRESP,
                         ARREADY,
